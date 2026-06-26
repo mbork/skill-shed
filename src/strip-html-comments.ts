@@ -1,5 +1,10 @@
 // * Strip HTML comments from Markdown
 // Fenced-code-block-aware: comments inside ``` or ~~~ blocks are preserved.
+// Indented code blocks (4+ leading spaces / a leading tab) are NOT protected: HTML
+// comments inside them ARE stripped, even though CommonMark treats such content as
+// literal text.  Detecting indented code blocks correctly is context-sensitive (they
+// cannot interrupt a paragraph, and indentation is relative inside lists), so we don't
+// track them.  Authors should use fenced blocks for any code that contains `<!-- -->`.
 
 import {make_fence_tracker} from './md-parse.ts'
 

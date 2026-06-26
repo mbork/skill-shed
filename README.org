@@ -74,10 +74,11 @@ contains a template skill frontmatter, an HTML comment and a stub to fill with t
   allowed-tools: Read Bash(rg *)
   ---
 
-  <!-- NOTE: HTML comments are stripped on skill deployment, except
-       inside code blocks.  To disable stripping for a file, remove
-       `.source` from its name.  For example, to disable stripping
-       here, rename this file from `SKILL.source.md` to `SKILL.md`. -->
+  <!-- NOTE: HTML comments are stripped on skill deployment,
+       except inside fenced code blocks.  To disable stripping
+       for a file, remove `.source` from its name.  For example,
+       to disable stripping here, rename this file
+       from `SKILL.source.md` to `SKILL.md`. -->
 
   # My-useful-skill skill
 #+end_example
@@ -152,10 +153,10 @@ First lint the skill (without checking the URLs).  Then, copy the skill's file(s
 =<skill-directory>= (the current directory by default) to =TARGET_DIRECTORY=, stripping HTML-syntax
 comments (and the =.source= part of the filename) from every encountered =.source.md= file.  These
 comments are /not/ stripped from blocks in backticks or tildes.  (/Note/: comments in inline code
-spans /will/ be stripped – this is a known limitation.)  This means that you can have
-=SKILL.source.md= (which will be copied to =SKILL.md= in the target directory, with HTML-like
-comments stripped) and =extra.md= where no renaming nor comment stripping will happen, both in the
-same skill directory.
+spans and indented code blocks /will/ be stripped – this is a known limitation.)  This means that
+you can have =SKILL.source.md= (which will be copied to =SKILL.md= in the target directory, with
+HTML-like comments stripped) and =extra.md= where no renaming nor comment stripping will happen,
+both in the same skill directory.
 
 The skill directory must contain a file which will generate =SKILL.md= in the target directory, that
 is, =SKILL.md= or =SKILL.source.md=.  Also, no two files in the skill directory may resolve to the
