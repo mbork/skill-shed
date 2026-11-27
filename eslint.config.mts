@@ -2,6 +2,7 @@ import ts_eslint from 'typescript-eslint'
 import stylistic from '@stylistic/eslint-plugin'
 
 export default ts_eslint.config(
+	{ignores: ['dist/']},
 	ts_eslint.configs.recommended,
 	ts_eslint.configs.stylistic,
 	stylistic.configs.recommended,

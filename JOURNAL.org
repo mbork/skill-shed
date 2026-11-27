@@ -5,6 +5,18 @@ A set of tools (in the form of a Node.js CLI script) for managing
 agent skills: format conversion, comment stripping, linting,
 deployment.  Currently in WiP/PoC stage.
 
+* TODO Build =dist/= with =tsgo= instead of =tsc=
+=prepack= compiles with =tsc=, while =typecheck= uses =tsgo=, so two compilers must
+agree on one configuration.  =tsgo --project tsconfig.build.json= was checked to emit
+the same 13 files with rewritten imports, and the installed package runs.  From blind
+review =blind-review-2026-11-27-0544-wt-38ce0d1=, finding =f4=.
+
+** Steps [/]
+- [ ] Switch =prepack= to =tsgo --project tsconfig.build.json=
+- [ ] Check =npm pack= output and a test install into a throwaway prefix
+** Decisions
+** Session log
+
 * DONE Bump up code coverage in tests
 :LOGBOOK:
 - State "DONE"       from "INPROGRESS" [2026-05-24 Sun 09:14]
