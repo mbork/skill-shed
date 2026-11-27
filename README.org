@@ -255,4 +255,5 @@ the timeout.
 ** Publishing a new release
 1. Bump =version= in =package.json=
 2. Commit and tag: =git tag vX.Y.Z=
-3. =npm publish --access public= (requires =//registry.npmjs.org/:_authToken= set in =~/.npmrc=)
+3. =npm run build && npm publish --access public= (requires =//registry.npmjs.org/:_authToken= set
+   in =~/.npmrc=)

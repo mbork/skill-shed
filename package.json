@@ -32,7 +32,8 @@
     "skill-shed": "dist/skill-shed.js"
   },
   "scripts": {
-    "prepack": "node --eval \"fs.rmSync('dist', {recursive: true, force: true})\" && tsgo --project tsconfig.build.json && node dist/skill-shed.js --help > /dev/null",
+    "prepack": "npm run build",
+    "build": "node --eval \"fs.rmSync('dist', {recursive: true, force: true})\" && tsgo --project tsconfig.build.json && node dist/skill-shed.js --help > /dev/null",
     "lint": "eslint .",
     "test": "node --test",
     "typecheck": "tsgo --noEmit",
