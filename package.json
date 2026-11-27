@@ -32,7 +32,7 @@
     "skill-shed": "src/skill-shed.ts"
   },
   "scripts": {
-    "postinstall": "patch-package",
+    "prepare": "patch-package",
     "lint": "eslint .",
     "test": "node --test",
     "typecheck": "tsgo --noEmit",
