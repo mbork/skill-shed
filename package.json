@@ -33,7 +33,7 @@
   },
   "scripts": {
     "prepare": "patch-package",
-    "prepack": "node --eval \"fs.rmSync('dist', {recursive: true, force: true})\" && tsc --project tsconfig.build.json && node dist/skill-shed.js --help > /dev/null",
+    "prepack": "node --eval \"fs.rmSync('dist', {recursive: true, force: true})\" && tsgo --project tsconfig.build.json && node dist/skill-shed.js --help > /dev/null",
     "lint": "eslint .",
     "test": "node --test",
     "typecheck": "tsgo --noEmit",

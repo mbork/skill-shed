@@ -11,9 +11,9 @@ agree on one configuration.  =tsgo --project tsconfig.build.json= was checked to
 the same 13 files with rewritten imports, and the installed package runs.  From blind
 review =blind-review-2026-11-27-0544-wt-38ce0d1=, finding =f4=.
 
-** Steps [/]
-- [ ] Switch =prepack= to =tsgo --project tsconfig.build.json=
-- [ ] Check =npm pack= output and a test install into a throwaway prefix
+** Steps [2/2]
+- [X] Switch =prepack= to =tsgo --project tsconfig.build.json=
+- [X] Check =npm pack= output and a test install into a throwaway prefix
 ** Decisions
 ** Session log
 
