@@ -1,6 +1,6 @@
 {
   "name": "@mbork_pl/skill-shed",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "A set of tools for managing agent skills",
   "keywords": [
     "skills",
